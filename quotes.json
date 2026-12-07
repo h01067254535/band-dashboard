@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "updated_utc": "2026-12-07T06:18:06Z",
+ "updated_kst": "2026-12-07 15:18",
+ "market": "closed",
+ "market_label": "장 마감",
+ "ok": true,
+ "quotes": [
+  {
+   "symbol": "QQQ",
+   "name": "나스닥100 ETF",
+   "currency": "USD",
+   "price": 654.41,
+   "prev": 672.16,
+   "chg_pct": -2.64,
+   "asof": "2026-12-04T21:00:01Z",
+   "session": "20261204",
+   "prev_session": "20261203",
+   "source": "yahoo",
+   "market": "closed"
+  },
+  {
+   "symbol": "QLD",
+   "name": "나스닥100 2배",
+   "currency": "USD",
+   "price": 72.42,
+   "prev": 76.45,
+   "chg_pct": -5.27,
+   "asof": "2026-12-04T21:00:00Z",
+   "session": "20261204",
+   "prev_session": "20261203",
+   "source": "yahoo",
+   "market": "closed"
+  },
+  {
+   "symbol": "TQQQ",
+   "name": "나스닥100 3배",
+   "currency": "USD",
+   "price": 49.39,
+   "prev": 53.67,
+   "chg_pct": -7.97,
+   "asof": "2026-12-04T21:00:01Z",
+   "session": "20261204",
+   "prev_session": "20261203",
+   "source": "yahoo",
+   "market": "closed"
+  },
+  {
+   "symbol": "^NDX",
+   "name": "나스닥100 지수",
+   "currency": "USD",
+   "price": 26895.39,
+   "prev": 27610.99,
+   "chg_pct": -2.59,
+   "asof": "2026-12-04T22:15:59Z",
+   "session": "20261204",
+   "prev_session": "20261203",
+   "source": "yahoo",
+   "market": "closed"
+  },
+  {
+   "symbol": "^VIX",
+   "name": "VIX 변동성",
+   "currency": "USD",
+   "price": 21.67,
+   "prev": 18.46,
+   "chg_pct": 17.39,
+   "asof": "2026-12-04T21:15:01Z",
+   "session": "20261204",
+   "prev_session": "20261203",
+   "source": "yahoo",
+   "market": "closed"
+  }
+ ],
+ "notes": []
+}
