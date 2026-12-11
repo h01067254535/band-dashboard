@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated_utc": "2026-12-11T05:09:34Z",
- "updated_kst": "2026-12-11 14:09",
+ "updated_utc": "2026-12-11T08:02:17Z",
+ "updated_kst": "2026-12-11 17:02",
  "market": "closed",
  "market_label": "장 마감",
  "ok": true,
@@ -69,7 +69,7 @@
    "session": "20261210",
    "prev_session": "20261209",
    "source": "yahoo",
-   "market": "closed"
+   "market": "open"
   }
  ],
  "notes": []
