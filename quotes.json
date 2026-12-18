@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "updated_utc": "2026-12-18T05:06:23Z",
- "updated_kst": "2026-12-18 14:06",
- "market": "closed",
- "market_label": "장 마감",
+ "updated_utc": "2026-12-18T12:31:11Z",
+ "updated_kst": "2026-12-18 21:31",
+ "market": "pre",
+ "market_label": "프리마켓",
  "ok": true,
  "quotes": [
   {
@@ -17,7 +17,7 @@
    "session": "20261217",
    "prev_session": "20261216",
    "source": "yahoo",
-   "market": "closed"
+   "market": "pre"
   },
   {
    "symbol": "QLD",
@@ -30,7 +30,7 @@
    "session": "20261217",
    "prev_session": "20261216",
    "source": "yahoo",
-   "market": "closed"
+   "market": "pre"
   },
   {
    "symbol": "TQQQ",
@@ -43,7 +43,7 @@
    "session": "20261217",
    "prev_session": "20261216",
    "source": "yahoo",
-   "market": "closed"
+   "market": "pre"
   },
   {
    "symbol": "^NDX",
@@ -56,20 +56,20 @@
    "session": "20261217",
    "prev_session": "20261216",
    "source": "yahoo",
-   "market": "closed"
+   "market": "pre"
   },
   {
    "symbol": "^VIX",
    "name": "VIX 변동성",
    "currency": "USD",
-   "price": 20.38,
-   "prev": 23.77,
-   "chg_pct": -14.26,
-   "asof": "2026-12-17T21:15:01Z",
-   "session": "20261217",
-   "prev_session": "20261216",
+   "price": 20.72,
+   "prev": 20.38,
+   "chg_pct": 1.67,
+   "asof": "2026-12-18T12:16:01Z",
+   "session": "20261218",
+   "prev_session": "20261217",
    "source": "yahoo",
-   "market": "closed"
+   "market": "open"
   }
  ],
  "notes": []
