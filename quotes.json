@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "updated_utc": "2026-12-21T22:58:14Z",
- "updated_kst": "2026-12-22 07:58",
- "market": "after",
- "market_label": "애프터마켓",
+ "updated_utc": "2026-12-22T02:26:03Z",
+ "updated_kst": "2026-12-22 11:26",
+ "market": "closed",
+ "market_label": "장 마감",
  "ok": true,
  "quotes": [
   {
@@ -17,7 +17,7 @@
    "session": "20261221",
    "prev_session": "20261218",
    "source": "yahoo",
-   "market": "after"
+   "market": "closed"
   },
   {
    "symbol": "QLD",
@@ -30,7 +30,7 @@
    "session": "20261221",
    "prev_session": "20261218",
    "source": "yahoo",
-   "market": "after"
+   "market": "closed"
   },
   {
    "symbol": "TQQQ",
@@ -43,7 +43,7 @@
    "session": "20261221",
    "prev_session": "20261218",
    "source": "yahoo",
-   "market": "after"
+   "market": "closed"
   },
   {
    "symbol": "^NDX",
@@ -56,7 +56,7 @@
    "session": "20261221",
    "prev_session": "20261218",
    "source": "yahoo",
-   "market": "after"
+   "market": "closed"
   },
   {
    "symbol": "^VIX",
@@ -69,7 +69,7 @@
    "session": "20261221",
    "prev_session": "20261218",
    "source": "yahoo",
-   "market": "after"
+   "market": "closed"
   }
  ],
  "notes": []
