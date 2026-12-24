@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "updated_utc": "2026-12-24T00:11:56Z",
- "updated_kst": "2026-12-24 09:11",
- "market": "after",
- "market_label": "애프터마켓",
+ "updated_utc": "2026-12-24T03:37:07Z",
+ "updated_kst": "2026-12-24 12:37",
+ "market": "closed",
+ "market_label": "장 마감",
  "ok": true,
  "quotes": [
   {
@@ -11,65 +11,65 @@
    "name": "나스닥100 ETF",
    "currency": "USD",
    "price": 677.26,
-   "prev": 677.99,
-   "chg_pct": -0.11,
+   "prev": 669.19,
+   "chg_pct": 1.21,
    "asof": "2026-12-23T21:00:00Z",
    "session": "20261223",
-   "prev_session": "20261221",
+   "prev_session": "20261222",
    "source": "yahoo",
-   "market": "after"
+   "market": "closed"
   },
   {
    "symbol": "QLD",
    "name": "나스닥100 2배",
    "currency": "USD",
    "price": 77.05,
-   "prev": 77.42,
-   "chg_pct": -0.48,
+   "prev": 75.39,
+   "chg_pct": 2.2,
    "asof": "2026-12-23T21:00:00Z",
    "session": "20261223",
-   "prev_session": "20261221",
+   "prev_session": "20261222",
    "source": "yahoo",
-   "market": "after"
+   "market": "closed"
   },
   {
    "symbol": "TQQQ",
    "name": "나스닥100 3배",
    "currency": "USD",
    "price": 53.72,
-   "prev": 54.19,
-   "chg_pct": -0.87,
+   "prev": 52.08,
+   "chg_pct": 3.15,
    "asof": "2026-12-23T21:00:00Z",
    "session": "20261223",
-   "prev_session": "20261221",
+   "prev_session": "20261222",
    "source": "yahoo",
-   "market": "after"
+   "market": "closed"
   },
   {
    "symbol": "^NDX",
    "name": "나스닥100 지수",
    "currency": "USD",
    "price": 27865.04,
-   "prev": 27897.92,
-   "chg_pct": -0.12,
+   "prev": 27528.26,
+   "chg_pct": 1.22,
    "asof": "2026-12-23T22:15:59Z",
    "session": "20261223",
-   "prev_session": "20261221",
+   "prev_session": "20261222",
    "source": "yahoo",
-   "market": "after"
+   "market": "closed"
   },
   {
    "symbol": "^VIX",
    "name": "VIX 변동성",
    "currency": "USD",
    "price": 15.68,
-   "prev": 17.0,
-   "chg_pct": -7.76,
+   "prev": 17.35,
+   "chg_pct": -9.63,
    "asof": "2026-12-23T21:15:01Z",
    "session": "20261223",
-   "prev_session": "20261221",
+   "prev_session": "20261222",
    "source": "yahoo",
-   "market": "after"
+   "market": "closed"
   }
  ],
  "notes": []
