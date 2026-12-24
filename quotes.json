@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated_utc": "2026-12-24T03:37:07Z",
- "updated_kst": "2026-12-24 12:37",
+ "updated_utc": "2026-12-24T08:43:34Z",
+ "updated_kst": "2026-12-24 17:43",
  "market": "closed",
  "market_label": "장 마감",
  "ok": true,
@@ -62,14 +62,14 @@
    "symbol": "^VIX",
    "name": "VIX 변동성",
    "currency": "USD",
-   "price": 15.68,
-   "prev": 17.35,
-   "chg_pct": -9.63,
-   "asof": "2026-12-23T21:15:01Z",
-   "session": "20261223",
-   "prev_session": "20261222",
+   "price": 15.63,
+   "prev": 15.68,
+   "chg_pct": -0.32,
+   "asof": "2026-12-24T08:28:31Z",
+   "session": "20261224",
+   "prev_session": "20261223",
    "source": "yahoo",
-   "market": "closed"
+   "market": "open"
   }
  ],
  "notes": []
