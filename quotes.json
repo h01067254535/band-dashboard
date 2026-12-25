@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "updated_utc": "2026-12-25T13:33:34Z",
- "updated_kst": "2026-12-25 22:33",
- "market": "pre",
- "market_label": "프리마켓",
+ "updated_utc": "2026-12-25T18:13:57Z",
+ "updated_kst": "2026-12-26 03:13",
+ "market": "open",
+ "market_label": "장중",
  "ok": true,
  "quotes": [
   {
@@ -17,7 +17,7 @@
    "session": "20261224",
    "prev_session": "20261223",
    "source": "yahoo",
-   "market": "pre"
+   "market": "open"
   },
   {
    "symbol": "QLD",
@@ -30,7 +30,7 @@
    "session": "20261224",
    "prev_session": "20261223",
    "source": "yahoo",
-   "market": "pre"
+   "market": "open"
   },
   {
    "symbol": "TQQQ",
@@ -43,7 +43,7 @@
    "session": "20261224",
    "prev_session": "20261223",
    "source": "yahoo",
-   "market": "pre"
+   "market": "open"
   },
   {
    "symbol": "^NDX",
@@ -56,7 +56,7 @@
    "session": "20261224",
    "prev_session": "20261223",
    "source": "yahoo",
-   "market": "pre"
+   "market": "open"
   },
   {
    "symbol": "^VIX",
