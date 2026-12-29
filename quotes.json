@@ -1,75 +1,75 @@
 {
  "schema": 1,
- "updated_utc": "2026-12-29T19:32:03Z",
- "updated_kst": "2026-12-30 04:32",
- "market": "open",
- "market_label": "장중",
+ "updated_utc": "2026-12-29T23:27:39Z",
+ "updated_kst": "2026-12-30 08:27",
+ "market": "after",
+ "market_label": "애프터마켓",
  "ok": true,
  "quotes": [
   {
    "symbol": "QQQ",
    "name": "나스닥100 ETF",
    "currency": "USD",
-   "price": 673.72,
+   "price": 674.72,
    "prev": 678.67,
-   "chg_pct": -0.73,
-   "asof": "2026-12-29T19:32:00Z",
+   "chg_pct": -0.58,
+   "asof": "2026-12-29T21:00:00Z",
    "session": "20261229",
    "prev_session": "20261228",
    "source": "yahoo",
-   "market": "open"
+   "market": "after"
   },
   {
    "symbol": "QLD",
    "name": "나스닥100 2배",
    "currency": "USD",
-   "price": 76.14,
+   "price": 76.4,
    "prev": 77.29,
-   "chg_pct": -1.48,
-   "asof": "2026-12-29T19:31:02Z",
+   "chg_pct": -1.15,
+   "asof": "2026-12-29T21:00:00Z",
    "session": "20261229",
    "prev_session": "20261228",
    "source": "yahoo",
-   "market": "open"
+   "market": "after"
   },
   {
    "symbol": "TQQQ",
    "name": "나스닥100 3배",
    "currency": "USD",
-   "price": 52.79,
+   "price": 53.01,
    "prev": 54.01,
-   "chg_pct": -2.26,
-   "asof": "2026-12-29T19:32:00Z",
+   "chg_pct": -1.85,
+   "asof": "2026-12-29T21:00:00Z",
    "session": "20261229",
    "prev_session": "20261228",
    "source": "yahoo",
-   "market": "open"
+   "market": "after"
   },
   {
    "symbol": "^NDX",
    "name": "나스닥100 지수",
    "currency": "USD",
-   "price": 27714.05,
+   "price": 27755.77,
    "prev": 27924.63,
-   "chg_pct": -0.75,
-   "asof": "2026-12-29T19:32:00Z",
+   "chg_pct": -0.6,
+   "asof": "2026-12-29T22:15:59Z",
    "session": "20261229",
    "prev_session": "20261228",
    "source": "yahoo",
-   "market": "open"
+   "market": "after"
   },
   {
    "symbol": "^VIX",
    "name": "VIX 변동성",
    "currency": "USD",
-   "price": 15.77,
+   "price": 15.55,
    "prev": 15.43,
-   "chg_pct": 2.2,
-   "asof": "2026-12-29T19:17:01Z",
+   "chg_pct": 0.78,
+   "asof": "2026-12-29T21:15:01Z",
    "session": "20261229",
    "prev_session": "20261228",
    "source": "yahoo",
-   "market": "open"
+   "market": "after"
   }
  ],
  "notes": []
