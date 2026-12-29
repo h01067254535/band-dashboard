@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "updated_utc": "2026-12-28T21:55:14Z",
- "updated_kst": "2026-12-29 06:55",
- "market": "after",
- "market_label": "애프터마켓",
+ "updated_utc": "2026-12-29T01:46:36Z",
+ "updated_kst": "2026-12-29 10:46",
+ "market": "closed",
+ "market_label": "장 마감",
  "ok": true,
  "quotes": [
   {
@@ -11,39 +11,39 @@
    "name": "나스닥100 ETF",
    "currency": "USD",
    "price": 678.67,
-   "prev": 680.84,
-   "chg_pct": -0.32,
+   "prev": 677.26,
+   "chg_pct": 0.21,
    "asof": "2026-12-28T21:00:00Z",
-   "session": "20261228",
-   "prev_session": "20261224",
+   "session": "20261224",
+   "prev_session": "20261223",
    "source": "yahoo",
-   "market": "after"
+   "market": "closed"
   },
   {
    "symbol": "QLD",
    "name": "나스닥100 2배",
    "currency": "USD",
    "price": 77.29,
-   "prev": 77.81,
-   "chg_pct": -0.67,
+   "prev": 77.05,
+   "chg_pct": 0.31,
    "asof": "2026-12-28T21:00:00Z",
-   "session": "20261228",
-   "prev_session": "20261224",
+   "session": "20261224",
+   "prev_session": "20261223",
    "source": "yahoo",
-   "market": "after"
+   "market": "closed"
   },
   {
    "symbol": "TQQQ",
    "name": "나스닥100 3배",
    "currency": "USD",
    "price": 54.01,
-   "prev": 54.49,
-   "chg_pct": -0.88,
+   "prev": 53.72,
+   "chg_pct": 0.54,
    "asof": "2026-12-28T21:00:00Z",
-   "session": "20261228",
-   "prev_session": "20261224",
+   "session": "20261224",
+   "prev_session": "20261223",
    "source": "yahoo",
-   "market": "after"
+   "market": "closed"
   },
   {
    "symbol": "^NDX",
@@ -52,11 +52,11 @@
    "price": 27924.63,
    "prev": 28003.51,
    "chg_pct": -0.28,
-   "asof": "2026-12-28T21:55:12Z",
+   "asof": "2026-12-28T22:15:59Z",
    "session": "20261228",
    "prev_session": "20261224",
    "source": "yahoo",
-   "market": "after"
+   "market": "closed"
   },
   {
    "symbol": "^VIX",
@@ -69,7 +69,7 @@
    "session": "20261228",
    "prev_session": "20261224",
    "source": "yahoo",
-   "market": "after"
+   "market": "closed"
   }
  ],
  "notes": []
